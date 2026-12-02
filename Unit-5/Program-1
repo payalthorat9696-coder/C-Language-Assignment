@@ -1,1 +1,19 @@
+Declare and initialize a pointer//
 
+#include <stdio.h>
+
+int main()
+{
+    int a = 10;
+    int *p;
+
+    p = &a;
+
+    printf("Value of a = %d", a);
+    printf("\nAddress of a = %p", (void*)&a);
+
+    printf("\nValue using pointer = %d", *p);
+    printf("\nAddress using pointer = %p", (void*)p);
+
+    return 0;
+}
